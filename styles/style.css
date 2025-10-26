@@ -1,0 +1,32 @@
+body {
+  background: #f6f7f8;
+}
+
+.card {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.table thead th {
+  background: #1f2937;
+  color: #fff;
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+.chip {
+  font-size: .75rem;
+  padding: .15rem .5rem;
+  border-radius: 1rem;
+  background: #eef2ff;
+}
+
+.card-body canvas {
+  max-height: 320px;
+  width: 100% !important;
+}
+
+.card.h-100 {
+  box-sizing: border-box;
+}

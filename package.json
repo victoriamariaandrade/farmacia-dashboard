@@ -1,0 +1,10 @@
+{
+    "name": "farmacia-dashboard-final",
+    "version": "1.0.0",
+    "description": "Dashboard de estoque (estático) - start script para servidor local",
+    "scripts": {
+        "start": "npx http-server . -p 8000"
+    },
+    "author": "",
+    "license": "MIT"
+}
